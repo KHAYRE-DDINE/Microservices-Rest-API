@@ -1,0 +1,47 @@
+﻿# Environment
+.env
+.env.*
+!.env.example
+
+# IDE
+.idea/
+.vscode/
+
+# Java / Spring Boot
+target/
+*.class
+*.jar
+
+# Node / Next.js
+node_modules/
+.next/
+out/
+tsconfig.tsbuildinfo
+
+# Logs
+*.log
+tmp_logs.txt
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Reports / presentations
+*.pdf
+*.pptx
+*.zip
+*.tex
+report/
+images/
+tools/
+pdf_content.txt
+update.py
+verify_report.py
+
+# Wrong generated files
+Accept
+GET
+Host
+User-Agent
+curl.exe
+docker
